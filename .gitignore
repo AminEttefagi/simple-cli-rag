@@ -1,0 +1,17 @@
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.idea/
+.vscode/
+
+# Vector Store local cache (optional, if you save FAISS locally later)
+faiss_index/
